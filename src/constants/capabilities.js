@@ -1,0 +1,13 @@
+/**
+ * Types of verification services or capabilities supported by vendors.
+ */
+export const CAPABILITIES = {
+  PAN_VERIFICATION: 'PAN_VERIFICATION',
+  AADHAAR_OKYC: 'AADHAAR_OKYC',
+  OCR: 'OCR',
+  FACE_MATCH: 'FACE_MATCH',
+  BANK_ACCOUNT_VERIFICATION: 'BANK_ACCOUNT_VERIFICATION',
+  PASSPORT_VERIFICATION: 'PASSPORT_VERIFICATION',
+};
+
+export default CAPABILITIES;
